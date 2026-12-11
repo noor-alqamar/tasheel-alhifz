@@ -61,10 +61,10 @@
           t.createElement("div",{className:"th-hide-levels"},
             ["كاملة","أخفِ ثلث","أخفِ ثلثين","أخفِ الكل"].map(function(lb,k){return t.createElement("button",{key:k,type:"button","aria-pressed":lvl===k,onClick:function(){setLvl(k);setPeek({});}},lb);})),
           t.createElement("div",{className:"th-audio-note"},"اقرأ الآية بصوتك، وبعد شوية أخفِي جزء أكبر. دوس على أي كلمة مخفية تظهر."),
-          tafs?t.createElement("div",{className:"th-card th-meaning",style:{marginTop:12,marginBottom:0}},
+          taf&&tafs?t.createElement("div",{className:"th-card th-meaning",style:{marginTop:12,marginBottom:0}},
             t.createElement("strong",null,"💡 المعنى"),
             t.createElement("div",{className:"th-muted",style:{marginTop:6,lineHeight:1.9}},tafs)):null,
-          tafs?null:t.createElement("button",{type:"button",className:"th-btn th-btn-soft th-btn-small",style:{marginTop:10},onClick:function(){setTaf(!0);}},"💡 افهم المعنى")),
+          tafs&&!taf?t.createElement("button",{type:"button",className:"th-btn th-btn-soft th-btn-small",style:{marginTop:10},onClick:function(){setTaf(!0);}},"💡 افهم المعنى"):null),
         t.createElement("button",{type:"button",className:"th-btn",style:{width:"100%"},onClick:function(){setStep(3);}},"التالي: سمّع ←")):
       t.createElement("div",null,
         t.createElement("div",{className:"th-card"},
