@@ -1,4 +1,4 @@
-var VERSION = 'tasheel-v2';
+var VERSION = 'tasheel-v3';
 var SHELL = ['./', './index.html', './app.js', './app.css', './vendor-react.js', './vendor-react-dom.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './AmiriQuran.ttf', './Tajawal-Regular.ttf', './Tajawal-Bold.ttf', './tasheel-hero.jpg'];
